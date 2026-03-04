@@ -1,0 +1,11 @@
+{
+  "name": "dotnet-backend",
+  "version": "1.0.0",
+  "description": "Skill for .NET 8 (LTS) and .NET 10 backend development with Clean Architecture, DDD, CQRS, TDD, JWT, Swagger, Docker, GitHub Actions, PostgreSQL and Oracle",
+  "skills": [
+    {
+      "name": "dotnet-backend",
+      "path": "./skill.md"
+    }
+  ]
+}
