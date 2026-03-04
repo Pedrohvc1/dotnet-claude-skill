@@ -39,7 +39,7 @@ npm install -g @anthropic/claude-code
 Dentro da pasta do seu projeto .NET, execute:
 
 ```bash
-npx skills add https://github.com/seu-usuario/dotnet-skill --skill dotnet-backend
+npx skills add https://github.com/Pedrohvc1/dotnet-claude-skill --skill dotnet-backend
 ```
 
 Isso criará o arquivo `.claude/skills/dotnet-backend.md` no seu projeto.
@@ -49,7 +49,7 @@ Isso criará o arquivo `.claude/skills/dotnet-backend.md` no seu projeto.
 Para deixar a skill disponível em todos os seus projetos sem precisar rodar o comando a cada vez:
 
 ```bash
-npx skills add https://github.com/seu-usuario/dotnet-skill --skill dotnet-backend --global
+npx skills add https://github.com/Pedrohvc1/dotnet-claude-skill --skill dotnet-backend --global
 ```
 
 ---
